@@ -1,6 +1,6 @@
 # Petteri Helttula
 
-> Portfolio of Petteri Helttula ("Petu"), a Helsinki-based product, data and AI builder (B.Eng. in ICT Engineering, Metropolia UAS). He bridges data analytics, AI tools and user experience — turning complex data into usable products, validating assumptions with domain knowledge and users, and building working prototypes with AI agents.
+> Portfolio of Petteri Helttula ("Petu"), a Helsinki-based product, growth and AI builder (B.Eng. in ICT Engineering, Metropolia UAS). He digs into the numbers, shapes the product, validates assumptions with domain knowledge and users, and ships working software with AI agents.
 
 For a complete, single-file Markdown summary of background, skills, target roles and all case studies, see [llms-full.txt](https://www.petu.design/llms-full.txt).
 
@@ -16,9 +16,9 @@ For a complete, single-file Markdown summary of background, skills, target roles
 ## Selected case studies
 
 - [Kelikamera AI](https://www.petu.design/kelikamera/): Live map of Finland's 800 Fintraffic road weather cameras with live LAM/TMS traffic, lazy-loaded salting/ploughing and roadworks layers, route search with estimated passing times, native macOS/iOS WidgetKit widgets, and winter 2026–27 data collection to train a local friction model for cameras without an optical surface sensor.
+- [Peluutin](https://www.petu.design/peluutin/): Mobile playing-time tracker and 2D/3D training exercise planner built with two junior football coaches, used across 4+ months and 20+ matches in football and futsal.
 - [Maamitta](https://www.petu.design/maamitta/): Map measurement, material estimator and PDF quote tool for Finnish landscaping, earthworks, paving and fencing contractors. Pick an official MML parcel with automatic building subtraction, draw partial yards or 3.5 m/4.0 m driveways, combine multiple zones and export PDF quotes, 4-line WhatsApp summaries, GeoJSON or KML. Live at https://maamitta.pages.dev/.
 - [KorisLab](https://www.petu.design/korislab/): Basketball analytics platform for women's and men's Korisliiga (692 games, 566 players, 96,019 shot attempts), featuring 1,000x Monte Carlo game simulation, play-by-play replay, matchup comparisons and natural-language season search.
-- [Peluutin](https://www.petu.design/peluutin/): Mobile playing-time tracker and 2D/3D training exercise planner built with two junior football coaches, used across 4+ months and 20+ matches in football and futsal.
 - [Helsinki Sports Map](https://www.petu.design/helsinki-sports-map/): Mobile-first map uniting 1,344 Helsinki sports venues across 178 districts from 3 open data sources (LIPAS, 1,065 Helsinki Service Map units, Paikkatietohaku) with walking, cycling, driving and HSL public transport routing, Meet-halfway search between two districts, and a manual data-review queue.
 
 ## Other projects
@@ -32,6 +32,6 @@ For a complete, single-file Markdown summary of background, skills, target roles
 - Location: Helsinki, Finland
 - Education: B.Eng. in Information and Communications Technology (ICT Engineering), Metropolia University of Applied Sciences
 - Languages: Finnish (native), English (fluent)
-- Target roles: Product Design, Data & AI Analytics, Product Analytics, UX & Decision-Support Tools, AI-Assisted Product Building
+- Target roles: Product Management (PM), Growth & GTM, AI Product Engineer / Builder, Product & Data Analytics, Early-Stage Product Roles
 - Email: helttula.petteri@gmail.com
 - [LinkedIn](https://www.linkedin.com/in/petteri-helttula/)
